@@ -1,5 +1,6 @@
 ---
-manufacturer: 
+manufacturer:adb shell /data/app/~~nxHj-T_IBKctQZvL-7pNSQ==/moe.shizuku.privileged.api-zvgf2jRf0871udBwomXFfg==/lib/arm64/libshizuku.so
+
     - oppo
 
 ---
